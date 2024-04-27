@@ -1,3 +1,7 @@
+## Disclaimer
+Spendy application is provided "as is" without any guarantees or warranty. In association with the product, the creators make no warranties of any kind, either express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement of intellectual property. Use of the application is at the user’s risk and discretion. The creators are not liable for any outcomes, financial or otherwise, arising from its use.
+
+
 ## How to Run This Project
 1. Clone this repository from [https://github.com/wenhaoq20/Spendy/](https://github.com/wenhaoq20/Spendy/)
 2. cd to the Spendy/ directory folder
